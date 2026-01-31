@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Contacts</title>
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<style>
+  body {
+    background: linear-gradient(135deg, #000010, #02021a, #000010);
+    background-size: 400% 400%;
+    animation: gradientShift 18s ease infinite;
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .hud-panel {
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(0,255,255,0.2);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,255,255,0.3);
+  }
+
+  nav a {
+    margin: 0 10px;
+    color: #0ff;
+    text-shadow: 0 0 6px #0ff;
+    text-decoration: none;
+    font-size: 18px;
+  }
+
+  nav a.active {
+    color: #fff;
+    text-shadow: 0 0 12px #0ff;
+    font-weight: bold;
+  }
+
+  nav a:hover {
+    text-shadow: 0 0 12px #0ff;
+    color: #fff !important;
+  }
+
+  footer a {
+    color: #0ff;
+    text-decoration: none;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="hud-panel">
+
+  <div style="text-align:center; margin-bottom: 10px;">
+    <div style="color:#fff; text-shadow:0 0 8px #0ff; margin-top:5px; font-size:33px;">
+      Scared Crow Games
+    </div>
+    <img src="assets/logo.png" alt="Logo" style="width:140px; border-radius:8px;">
+  </div>
+
+  <nav style="margin-bottom: 30px; text-align:center;">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contacts.html" class="active">Contacts</a>
+  </nav>
+
+  <!-- <h1>Contact Us</h1> -->
+  <div class="hud-panel" style="max-width:500px; margin:auto; margin-top:20px; text-align:center;">
+	<p><strong></strong><a href="https://youtube.com/@scaredcrowgames" style="color:#0ff;">YouTube</a></p>
+	<p><strong></strong><a href="https://discord.gg/VKgbqUyz5a" style="color:#0ff;">Discord</a></p>
+	<p><strong></strong><a href="https://play.google.com/store/apps/dev?id=8346257844668786708" style="color:#0ff;">Google Play</a></p>
+	<p><strong></strong><a href="https://github.com/ScaredCrowGames" style="color:#0ff;">GitHub</a></p>
+    <p><strong>Email: </strong><a href="mailto:scared.crow.games.official@gmail.com" style="color:#0ff;">scared.crow.games.official@gmail.com</a></p>
+    <!-- <p><strong>Twitter / X:</strong> <a href="https://twitter.com/your-handle" style="color:#0ff;">@your-handle</a></p> -->
+  </div>
+
+  <footer style="margin-top:40px; text-align:center; color:#0ff; text-shadow:0 0 6px #0ff;">
+    © 2026 Scared Crow Games
+    <br>
+    <a href="https://discord.gg/VKgbqUyz5a">Discord</a> |
+    <a href="https://github.com/ScaredCrowGames">GitHub</a> |
+    <a href="https://youtube.com/@scaredcrowgames">YouTube</a> |
+    <a href="mailto:scared.crow.games.official@gmail.com">Email</a>
+  </footer>
+
+</div>
+
+</body>
+</html>
